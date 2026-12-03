@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeC — Video Production, Retention Editing &amp; Brand Graphics</title>
+  <link rel="icon" type="image/svg+xml" href="assets/wec-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Architectural Masthead Navigation -->
+  <header class="studio-nav">
+    <div class="nav-left">
+      <a href="#hero" class="brand-mark">
+        <img src="assets/wec-logo.svg" alt="WeC Logo" class="wec-logo-img" />
+        <span class="brand-name">WeC</span>
+        <span class="brand-tag">CREATIVE AGENCY</span>
+      </a>
+      <span class="nav-loc">JAIPUR · GLOBAL REMOTE</span>
+    </div>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#timeline-lab">01 / TIMELINE</a>
+      <a href="#reels-vault">02 / REELS</a>
+      <a href="#graphics-studio">03 / GRAPHICS</a>
+      <a href="#strategy-cv">04 / CREDENTIALS</a>
+      <a href="#pitch-builder" class="nav-cta">PRICING &amp; BRIEF →</a>
+    </nav>
+
+    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#timeline-lab">01 / INTERACTIVE TIMELINE</a>
+    <a href="#reels-vault">02 / REELS VAULT (11 CUTS)</a>
+    <a href="#graphics-studio">03 / BRAND GRAPHICS (32 PLATES)</a>
+    <a href="#strategy-cv">04 / STRATEGY &amp; CREDENTIALS</a>
+    <a href="#pitch-builder">05 / PACKAGES &amp; BRIEF</a>
+  </div>
+
+  <main>
+    <!-- =========================================================
+         HERO: EDITORIAL MAGAZINE COVER & 3-FRAME REEL STAGE
+    ========================================================== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="badge-solid">VIDEO AGENCY &amp; CREATIVE DIRECTION</span>
+            <span class="badge-outline">ISSUE 2026 // 4K · 100FPS</span>
+          </div>
+
+          <h1 class="hero-title">
+            WE CUT<br />
+            <span class="serif-italic">attention.</span><br />
+            WE DESIGN<br />
+            <span class="text-redline serif-italic">desire.</span>
+          </h1>
+
+          <p class="hero-lead">
+            High-retention vertical cinema, beat-synced commercials, and editorial brand graphics engineered from trend research to final color grade. Every frame below is shipped client work.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn-primary" id="playLeadReelBtn">
+              <span>▶ WATCH SHOWCASE REEL</span>
+              <span class="btn-kbd">SPACE</span>
+            </button>
+            <a href="#timeline-lab" class="btn-ghost">
+              <span>SCRUB NLE TIMELINE</span>
+              <span>↘</span>
+            </a>
+          </div>
+
+          <div class="telemetry-strip">
+            <div class="tele-item">
+              <strong>11</strong>
+              <span>Master Cuts (Up to 4K 100fps)</span>
+            </div>
+            <div class="tele-item">
+              <strong>32</strong>
+              <span>Brand Posters &amp; Lookbook Plates</span>
+            </div>
+            <div class="tele-item">
+              <strong>05</strong>
+              <span>Agency, Strategy &amp; Brand Roles</span>
+            </div>
+            <div class="tele-item">
+              <strong>9:16</strong>
+              <span>Reels · Shorts · Commercial</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Screen Vertical Editorial Stage -->
+        <div class="hero-stage" aria-label="Featured Vertical Reels">
+          <div class="stage-header">
+            <span class="mono-xs">SELECTED REEL PLATES · CLICK ANY FRAME TO SCREEN</span>
+            <button type="button" class="audio-toggle-pill" id="heroSoundBtn">
+              <span id="heroSoundIcon">🔇</span>
+              <span id="heroSoundLabel">SOUND OFF</span>
+            </button>
+          </div>
+
+          <div class="stage-phones">
+            <div class="stage-card stage-card-left" data-slug="redline-espresso-hook">
+              <div class="stage-card-hud">
+                <span class="rec-tag">PLATE 01 · F&amp;B</span>
+                <span>07.5s</span>
+              </div>
+              <video autoplay loop muted playsinline preload="metadata" poster="assets/posters/redline-espresso-hook.jpg">
+                <source src="assets/videos/redline-espresso-hook.mp4" type="video/mp4" />
+              </video>
+              <div class="stage-card-foot">
+                <strong>RedLine Espresso Hook</strong>
+                <span>4K · Macro &amp; Brand Lockup</span>
+              </div>
+            </div>
+
+            <div class="stage-card stage-card-center" data-slug="founder-car-retention">
+              <div class="stage-card-hud">
+                <span class="rec-tag live">PLATE 02 · RETENTION</span>
+                <span>59.2s</span>
+              </div>
+              <video id="heroCenterVideo" autoplay loop muted playsinline preload="metadata" poster="assets/posters/founder-car-retention.jpg">
+                <source src="assets/videos/founder-car-retention.mp4" type="video/mp4" />
+              </video>
+              <div class="stage-card-foot">
+                <strong>Founder Tech Breakdown</strong>
+                <span>4K 60fps · Dynamic Captions</span>
+              </div>
+            </div>
+
+            <div class="stage-card stage-card-right" data-slug="festive-fashion-lookbook">
+              <div class="stage-card-hud">
+                <span class="rec-tag">PLATE 03 · 100FPS</span>
+                <span>32.9s</span>
+              </div>
+              <video autoplay loop muted playsinline preload="metadata" poster="assets/posters/festive-fashion-lookbook.jpg">
+                <source src="assets/videos/festive-fashion-lookbook.mp4" type="video/mp4" />
+              </video>
+              <div class="stage-card-foot">
+                <strong>Festive Apparel Lookbook</strong>
+                <span>100fps · Beat Transitions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stark Editorial Ticker -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>REDLINE CAFÉ N' GARAGE</span><i>/</i>
+          <span>4K 60FPS COMMERCIAL CUTS</span><i>/</i>
+          <span>100FPS FASHION TRANSITIONS</span><i>/</i>
+          <span>HINGLISH RETENTION CAPTIONS</span><i>/</i>
+          <span>27-PAGE GRAPHIC SYSTEM</span><i>/</i>
+          <span>SOCIALPIECE STRATEGY</span><i>/</i>
+          <span>ARTISANAL F&amp;B STORYTELLING</span><i>/</i>
+          <span>TEJAS CAMPUS BRAND FILM</span><i>/</i>
+          <span>REDLINE CAFÉ N' GARAGE</span><i>/</i>
+          <span>4K 60FPS COMMERCIAL CUTS</span><i>/</i>
+          <span>100FPS FASHION TRANSITIONS</span><i>/</i>
+          <span>HINGLISH RETENTION CAPTIONS</span><i>/</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 1: INTERACTIVE NLE TIMELINE ("THE CUTTING ROOM")
+    ========================================================== -->
+    <section id="timeline-lab" class="section-block section-dark">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 // INTERACTIVE NLE TIMELINE</span>
+            <h2 class="section-title">Scrub the <span class="serif-italic">Cutting Room.</span></h2>
+          </div>
+          <p class="section-sub">
+            Click any clip block or drag the razor playhead across the multi-track sequence to inspect hooks, pacing notes, and live previews.
+          </p>
+        </div>
+
+        <div class="nle-workspace">
+          <!-- Left: Program Monitor -->
+          <div class="nle-monitor-panel">
+            <div class="nle-panel-bar">
+              <span>PROGRAM MONITOR</span>
+              <span class="mono-red" id="nleMonitorTc">00:07</span>
+            </div>
+            <div class="nle-monitor-stage" id="nleMonitorStage">
+              <video id="nlePreviewVideo" playsinline muted loop preload="metadata" poster="assets/posters/redline-espresso-hook.jpg">
+                <source src="assets/videos/redline-espresso-hook.mp4" type="video/mp4" />
+              </video>
+              <img id="nlePreviewImg" src="" alt="Graphic Preview" class="hidden" />
+            </div>
+            <div class="nle-inspector" id="nleInspector">
+              <div class="nle-inspector-top">
+                <div>
+                  <span class="badge-mono" id="nleClipCategory">HOSPITALITY · COMMERCIAL</span>
+                  <h3 id="nleClipTitle">RedLine Garage &amp; Café — Espresso Hook</h3>
+                </div>
+                <button type="button" class="btn-mini-red" id="nleOpenFullBtn">FULL SCREEN ↗</button>
+              </div>
+              <p id="nleClipNotes">Steam-wand purge hook into dual espresso macro and latte art brand lockup.</p>
+              <div class="nle-spec-pills" id="nleSpecPills"></div>
+            </div>
+          </div>
+
+          <!-- Right: Multi-Track Interactive Timeline -->
+          <div class="nle-timeline-panel">
+            <div class="nle-panel-bar">
+              <div class="nle-tools">
+                <span class="tool-active">V SELECT</span>
+                <span>C RAZOR</span>
+                <span>SNAP</span>
+              </div>
+              <span class="mono-xs">SEQ // AGENCY_MASTER_2026</span>
+            </div>
+
+            <div class="nle-ruler-wrap" id="nleRulerWrap">
+              <div class="nle-ruler-ticks" id="nleRulerTicks"></div>
+              <div class="nle-playhead" id="nlePlayhead" style="left: 6%;">
+                <div class="playhead-cap"></div>
+                <div class="playhead-line"></div>
+              </div>
+            </div>
+
+            <div class="nle-tracks" id="nleTracks"></div>
+
+            <div class="nle-footer-hint">
+              <span>Click any clip block to preview it in the monitor, or drag the top ruler to scrub across tracks.</span>
+              <span class="mono-xs">11 VIDEO CUTS · 5 HERO PLATES</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: REELS & COMMERCIAL VAULT (11 VERTICAL CUTS)
+    ========================================================== -->
+    <section id="reels-vault" class="section-block">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 // COMPLETE VIDEO ARCHIVE</span>
+            <h2 class="section-title">The Reels <span class="serif-italic">Vault.</span></h2>
+          </div>
+          <p class="section-sub">
+            Hover any reel for instant motion preview. Click to launch the Screening Room with frame-accurate scrubbing, speed control, aspect-ratio toggle, and 9:16 safe-zone guides.
+          </p>
+        </div>
+
+        <div class="vault-toolbar">
+          <div class="filter-pills" id="videoFilters">
+            <button type="button" class="filter-btn active" data-filter="all">All Cuts <span>11</span></button>
+            <button type="button" class="filter-btn" data-filter="redline">RedLine Café <span>2</span></button>
+            <button type="button" class="filter-btn" data-filter="artisanal">Artisanal F&amp;B <span>5</span></button>
+            <button type="button" class="filter-btn" data-filter="retention">Creator &amp; Retention <span>2</span></button>
+            <button type="button" class="filter-btn" data-filter="fashion">Fashion 100fps <span>1</span></button>
+            <button type="button" class="filter-btn" data-filter="brand">Brand Film <span>1</span></button>
+          </div>
+
+          <div class="vault-controls">
+            <label class="search-box">
+              <span>⌕</span>
+              <input type="text" id="videoSearch" placeholder="Search hook, client, fps..." />
+            </label>
+            <select id="videoSort" class="sort-select" aria-label="Sort reels">
+              <option value="featured">Curated Order</option>
+              <option value="duration-desc">Longest First</option>
+              <option value="duration-asc">Snappiest Hooks First</option>
+              <option value="fps-desc">Highest FPS First</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="reels-grid" id="reelsGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: REDLINE CAFÉ N' GARAGE — BRAND GRAPHICS STUDIO
+    ========================================================== -->
+    <section id="graphics-studio" class="section-block graphics-section" data-theme="paper">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 // ART DIRECTION &amp; PRINT / SOCIAL DESIGN</span>
+            <h2 class="section-title">RedLine Café <span class="serif-italic">Graphics Studio.</span></h2>
+          </div>
+          <div class="lightroom-switch-wrap">
+            <p class="section-sub">
+              5 standalone campaign posters + the complete 27-page RedLine Café N' Garage visual identity deck.
+            </p>
+            <button type="button" class="lightroom-toggle" id="lightroomToggle">
+              <span class="lt-dot"></span>
+              <span id="lightroomLabel">INVERT TO INK BLACK</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="sub-bar">
+          <span class="mono-xs">FEATURED CAMPAIGN KEY VISUALS (HIGH-RES MASTERS)</span>
+          <span class="mono-xs">CLICK ANY POSTER TO INSPECT FULL-BLEED</span>
+        </div>
+        <div class="hero-posters-grid" id="heroPostersGrid"></div>
+
+        <div class="interactive-lab-grid">
+          <!-- Style Comparator -->
+          <div class="lab-card">
+            <div class="lab-card-head">
+              <div>
+                <span class="badge-mono">A/B/C SYSTEM EXPLORATION</span>
+                <h3>Menu Visual Style Comparator</h3>
+              </div>
+              <div class="lab-tabs" id="comparatorProductTabs">
+                <button type="button" class="lab-tab active" data-product="burger">Burger Series</button>
+                <button type="button" class="lab-tab" data-product="hummus">Hummus Toast</button>
+              </div>
+            </div>
+
+            <div class="comparator-stage">
+              <div class="comparator-image-wrap">
+                <img id="comparatorImg" src="assets/graphics/redline_deck/page_25.png" alt="RedLine Menu Style" />
+              </div>
+              <div class="comparator-controls">
+                <p class="comp-caption" id="comparatorCaption">Burger Style 01 — Bold Stacked Ingredient Type on Warm Ivory</p>
+                <div class="style-pills" id="comparatorStyleBtns">
+                  <button type="button" class="style-pill active" data-style="0">Style 01 · Split Type</button>
+                  <button type="button" class="style-pill" data-style="1">Style 02 · Moody Exploded</button>
+                  <button type="button" class="style-pill" data-style="2">Style 03 · Retro Checkered</button>
+                </div>
+                <button type="button" class="btn-ghost btn-sm" id="comparatorZoomBtn">Inspect Plate Fullscreen ↗</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive "This or That?" Poll -->
+          <div class="lab-card poll-lab-card">
+            <div class="lab-card-head">
+              <div>
+                <span class="badge-mono">ENGAGEMENT CREATIVE · LIVE DEMO</span>
+                <h3>RedLine "This or That?" Poll</h3>
+              </div>
+              <span class="mono-xs" id="pollTotalVotes">142 AGENCY VOTES</span>
+            </div>
+
+            <div class="poll-visual-split">
+              <button type="button" class="poll-choice poll-left" id="voteSandwichBtn">
+                <img src="assets/graphics/redline_deck/page_16.png" alt="Team Sandwich vs Dessert" />
+                <div class="poll-overlay">
+                  <span class="poll-tag">OPTION A</span>
+                  <strong>TEAM SANDWICH</strong>
+                  <span class="poll-pct" id="sandwichPct">58%</span>
+                </div>
+              </button>
+              <button type="button" class="poll-choice poll-right" id="voteDessertBtn">
+                <img src="assets/graphics/redline-this-or-that.png" alt="Pick Your Team" />
+                <div class="poll-overlay">
+                  <span class="poll-tag">OPTION B</span>
+                  <strong>TEAM DESSERT</strong>
+                  <span class="poll-pct" id="dessertPct">42%</span>
+                </div>
+              </button>
+            </div>
+
+            <div class="poll-bar-track">
+              <div class="poll-bar-fill" id="pollBarFill" style="width: 58%;"></div>
+            </div>
+            <p class="poll-hint" id="pollStatusMsg">Click either side to cast a vote — built directly from our RedLine social engagement posters.</p>
+          </div>
+        </div>
+
+        <div class="deck-header">
+          <div>
+            <span class="mono-xs">COMPLETE ARCHIVE · REDLINE_CAFE_ALL_GRAPHICS.PDF</span>
+            <h3>All 27 Curated Campaign Plates</h3>
+          </div>
+          <div class="filter-pills" id="deckFilters">
+            <button type="button" class="filter-btn active" data-deck="all">All Plates <span>27</span></button>
+            <button type="button" class="filter-btn" data-deck="diptych">Split &amp; Diptych <span>7</span></button>
+            <button type="button" class="filter-btn" data-deck="minimal">Editorial Cream <span>11</span></button>
+            <button type="button" class="filter-btn" data-deck="moody">Dark &amp; Poll <span>3</span></button>
+            <button type="button" class="filter-btn" data-deck="styles">Menu Variants <span>6</span></button>
+          </div>
+        </div>
+
+        <div class="deck-grid" id="deckGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: STRATEGY-FIRST WORKFLOW & VERIFIED EXPERIENCE
+    ========================================================== -->
+    <section id="strategy-cv" class="section-block">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">04 // WHY CLIENTS RETAIN US</span>
+            <h2 class="section-title">Strategy Before <span class="serif-italic">Timeline.</span></h2>
+          </div>
+          <p class="section-sub">
+            Backed by real content research, social media management, and startup ecosystem coordination in Jaipur — every cut starts with audience psychology, not random transitions.
+          </p>
+        </div>
+
+        <div class="pipeline-grid">
+          <div class="pipe-step">
+            <span class="pipe-num">01</span>
+            <h4>Trend &amp; Competitor Research</h4>
+            <p>Hook audits, format analysis, and script angles built from real platform retention data.</p>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-num">02</span>
+            <h4>Rhythm &amp; Retention Cut</h4>
+            <p>J-cuts, speed ramps, 100fps slow-mo beats, and Hinglish/English kinetic typography.</p>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-num">03</span>
+            <h4>Cohesive Brand Graphics</h4>
+            <p>Menu systems, split diptychs, polls, and thumbnails so your feed looks unmistakably yours.</p>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-num">04</span>
+            <h4>Campaign &amp; Calendar Ops</h4>
+            <p>Consistent shipping cadence, creator/founder coordination, and performance iteration.</p>
+          </div>
+        </div>
+
+        <div class="cv-wrap">
+          <div class="cv-sidebar">
+            <span class="badge-mono">VERIFIED CREDENTIALS · JASHAN JINDAL</span>
+            <h3>Experience &amp; Direct Contact</h3>
+            <p>Proven across creative agencies, hospitality brands, startup incubation, and large-scale regional events in Jaipur.</p>
+            <div class="cv-stat-box">
+              <div><strong>Jaipur, IN</strong><span>Base Operations</span></div>
+              <div><strong>2024 — Present</strong><span>Active Track Record</span></div>
+            </div>
+            <div class="cv-contact-links">
+              <a href="tel:+917023782239" class="contact-pill">📞 +91 7023782239</a>
+              <a href="mailto:jashanjindal234@gmail.com" class="contact-pill">✉ jashanjindal234@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="cv-list" id="cvList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: INTERACTIVE CLIENT SPRINT & SCOPE BUILDER
+    ========================================================== -->
+    <section id="pitch-builder" class="section-block section-dark pitch-section">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">05 // PRICING PACKAGES &amp; BRIEF BUILDER</span>
+            <h2 class="section-title">WeC Retainer <span class="serif-italic">Packages.</span></h2>
+          </div>
+          <p class="section-sub">
+            Transparent monthly production plans for businesses &amp; founders. Click any package below to auto-build your creative brief.
+          </p>
+        </div>
+
+        <!-- 3 Pricing Tiers -->
+        <div class="pricing-grid" id="pricingGrid">
+          <button type="button" class="price-card active" data-plan="business-core">
+            <div class="price-top">
+              <span class="price-tag">BUSINESS SHOOT</span>
+              <span class="price-badge">STARTER</span>
+            </div>
+            <div class="price-amount">₹20,000<span>/ month</span></div>
+            <p class="price-desc">Complete monthly content engine for brands needing consistent shoot + high-retention edits.</p>
+            <ul class="price-list">
+              <li>✓ On-site Business Shoot</li>
+              <li>✓ <strong>12 High-Retention Reels</strong></li>
+              <li>✓ <strong>4 Brand Carousels</strong></li>
+              <li>✓ Color Grading, SFX &amp; Captions</li>
+            </ul>
+            <span class="price-cta">SELECTED PLAN ✓</span>
+          </button>
+
+          <button type="button" class="price-card featured" data-plan="business-full">
+            <div class="price-top">
+              <span class="price-tag">FULL BUSINESS SOCIAL</span>
+              <span class="price-badge badge-acid">ALL-IN-ONE</span>
+            </div>
+            <div class="price-amount">₹35,000<span>/ month</span></div>
+            <p class="price-desc">Everything in Business Social Media — production, paid growth, search, and daily community handling.</p>
+            <ul class="price-list">
+              <li>✓ Everything in ₹20K Plan (<strong>12 Reels + 4 Carousels + Shoot</strong>)</li>
+              <li>✓ <strong>Meta Ads</strong> Setup &amp; Creative Scaling</li>
+              <li>✓ <strong>SEO</strong> Optimization &amp; Discoverability</li>
+              <li>✓ <strong>Instagram Inbox / DM &amp; Full Account Handling</strong></li>
+            </ul>
+            <span class="price-cta">SELECT THIS PLAN →</span>
+          </button>
+
+          <button type="button" class="price-card" data-plan="personal-brand">
+            <div class="price-top">
+              <span class="price-tag">PERSONAL BRANDING</span>
+              <span class="price-badge">FOUNDERS</span>
+            </div>
+            <div class="price-amount">₹35,000 – ₹40,000<span>/ month</span></div>
+            <p class="price-desc">End-to-end authority building for founders, coaches, and creators ready to own their niche.</p>
+            <ul class="price-list">
+              <li>✓ <strong>Shooting</strong> (Studio &amp; On-Location Setups)</li>
+              <li>✓ <strong>Scripting</strong> (Trend Research &amp; Hook Frameworks)</li>
+              <li>✓ <strong>Editing</strong> (Retention Cuts, B-Roll &amp; Captions)</li>
+              <li>✓ Consistent Founder Voice Packaging</li>
+            </ul>
+            <span class="price-cta">SELECT THIS PLAN →</span>
+          </button>
+        </div>
+
+        <div class="pitch-grid">
+          <div class="pitch-options">
+            <div class="pitch-group">
+              <span class="mono-xs">01 · CUSTOMIZE / ADD DELIVERABLES</span>
+              <div class="scope-toggles" id="scopeToggles">
+                <button type="button" class="scope-chip active" data-scope="reels">
+                  <strong>12 Reels + Business Shoot</strong>
+                  <span>On-site shoot &amp; 12 retention cuts</span>
+                </button>
+                <button type="button" class="scope-chip active" data-scope="graphics">
+                  <strong>4 Brand Carousels / Posters</strong>
+                  <span>RedLine-grade key visuals &amp; polls</span>
+                </button>
+                <button type="button" class="scope-chip" data-scope="growth">
+                  <strong>Meta Ads, SEO &amp; Insta Inbox</strong>
+                  <span>Full business social media management</span>
+                </button>
+                <button type="button" class="scope-chip" data-scope="personal">
+                  <strong>Personal Brand (Shoot + Script + Edit)</strong>
+                  <span>Founder research, scripts &amp; retention</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="pitch-group">
+              <span class="mono-xs">02 · TURNAROUND CADENCE</span>
+              <div class="turnaround-row" id="turnaroundRow">
+                <button type="button" class="turn-btn active" data-turn="Monthly Retainer (Scheduled Shoot + Weekly Drops)">Monthly Retainer</button>
+                <button type="button" class="turn-btn" data-turn="Standard (48–72h per cut)">Standard · 48–72h</button>
+                <button type="button" class="turn-btn" data-turn="Priority Sprint (24h turnaround)">Priority · 24h</button>
+              </div>
+            </div>
+
+            <div class="pitch-group">
+              <span class="mono-xs">03 · BRAND / FOUNDER NAME (OPTIONAL)</span>
+              <input type="text" id="clientBrandInput" class="brand-input" placeholder="e.g., RedLine Café, SaaS Founder, Fashion Drop..." />
+            </div>
+          </div>
+
+          <div class="pitch-summary-card">
+            <div class="summary-top">
+              <span class="badge-solid">LIVE BRIEF READY</span>
+              <span class="mono-xs">WeC CREATIVE AGENCY</span>
+            </div>
+            <h3>Your Custom Production Brief</h3>
+            <pre class="brief-preview" id="briefPreview"></pre>
+            <div class="summary-actions">
+              <button type="button" class="btn-primary" id="copyBriefBtn">
+                <span id="copyBriefText">COPY BRIEF TO CLIPBOARD</span>
+              </button>
+              <a href="https://wa.me/917023782239" target="_blank" rel="noopener" class="btn-ghost" id="sendWaBtn">WHATSAPP ↗</a>
+              <a href="mailto:jashanjindal234@gmail.com" class="btn-ghost" id="sendEmailBtn">EMAIL ↗</a>
+              <button type="button" class="btn-ghost" id="downloadBriefBtn">DOWNLOAD .TXT</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="studio-footer">
+    <div class="footer-inner">
+      <div class="footer-brand-wrap">
+        <img src="assets/wec-logo.svg" alt="WeC Logo" class="wec-logo-img" />
+        <div>
+          <strong class="brand-name">WeC — JASHAN JINDAL</strong>
+          <p>Video Production · Retention Editing · Brand Graphics · Meta Ads &amp; SEO</p>
+        </div>
+      </div>
+      <div class="footer-contact">
+        <a href="tel:+917023782239">+91 7023782239</a>
+        <span>/</span>
+        <a href="https://wa.me/917023782239" target="_blank" rel="noopener">WhatsApp</a>
+        <span>/</span>
+        <a href="mailto:jashanjindal234@gmail.com">jashanjindal234@gmail.com</a>
+      </div>
+      <div class="footer-meta">
+        <span>11 Master Cuts · 32 Brand Plates</span>
+        <span>Built directly from live agency deliverables</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       SCREENING ROOM MODAL (FULL VIDEO PLAYER)
+  ========================================================== -->
+  <div class="modal-backdrop hidden" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="screening-room">
+      <button type="button" class="modal-close" id="closeVideoModal" aria-label="Close Screening Room">✕ ESC</button>
+
+      <div class="screening-player-col">
+        <div class="phone-stage-wrap">
+          <div class="phone-frame" id="modalPhoneFrame" data-ratio="9:16">
+            <video id="modalVideo" playsinline loop preload="auto"></video>
+
+            <div class="safe-zone-overlay hidden" id="safeZoneOverlay" aria-hidden="true">
+              <div class="sz-top">Reels / Shorts Safe Top Margin (14%)</div>
+              <div class="sz-right">
+                <span>♥</span><span>💬</span><span>↗</span><span>⋯</span>
+              </div>
+              <div class="sz-bottom">Caption &amp; CTA Protected Zone (20%)</div>
+            </div>
+
+            <button type="button" class="center-play-btn" id="modalCenterPlay" aria-label="Toggle Play">▶</button>
+          </div>
+        </div>
+
+        <div class="transport-bar">
+          <div class="scrub-row">
+            <span class="mono-xs" id="modalCurTime">00:00</span>
+            <input type="range" id="modalScrubber" min="0" max="100" value="0" step="0.1" aria-label="Video Scrubber" />
+            <span class="mono-xs" id="modalDurTime">00:00</span>
+          </div>
+          <div class="transport-btns">
+            <div class="tb-group">
+              <button type="button" class="tb-btn" id="modalPlayPause">❚❚ PAUSE</button>
+              <button type="button" class="tb-btn" id="modalBack3">-3s</button>
+              <button type="button" class="tb-btn" id="modalFwd3">+3s</button>
+            </div>
+            <div class="tb-group">
+              <button type="button" class="tb-btn" id="modalRatioBtn" title="Switch Preview Aspect Ratio">9:16</button>
+              <button type="button" class="tb-btn" id="modalSpeedBtn">1.0x</button>
+              <button type="button" class="tb-btn" id="modalMuteBtn">🔊 SOUND</button>
+              <button type="button" class="tb-btn" id="modalSafeZoneBtn" title="Toggle IG Reels / Shorts UI Safe-Zone Guides (Z)">SAFE ZONES</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screening-info-col">
+        <div class="si-head">
+          <span class="badge-mono" id="modalCategory">CATEGORY</span>
+          <span class="mono-xs" id="modalCounter">01 / 11</span>
+        </div>
+        <h2 id="modalTitle">Reel Title</h2>
+        <p class="si-desc" id="modalDesc"></p>
+
+        <div class="si-section">
+          <span class="mono-xs">EDITING CRAFT &amp; RETENTION NOTES</span>
+          <ul class="craft-list" id="modalCraftList"></ul>
+        </div>
+
+        <div class="si-section">
+          <span class="mono-xs">MASTER SOURCE TELEMETRY</span>
+          <div class="telemetry-grid" id="modalTelemetry"></div>
+        </div>
+
+        <div class="si-nav">
+          <button type="button" class="btn-ghost" id="modalPrevBtn">← PREV CUT</button>
+          <button type="button" class="btn-primary" id="modalNextBtn">NEXT CUT →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       GRAPHIC DESIGN LIGHTBOX MODAL
+  ========================================================== -->
+  <div class="modal-backdrop hidden" id="graphicModal" role="dialog" aria-modal="true" aria-labelledby="gfxModalTitle">
+    <div class="gfx-lightbox">
+      <button type="button" class="modal-close" id="closeGfxModal" aria-label="Close Lightbox">✕ ESC</button>
+      <div class="gfx-stage">
+        <img id="gfxModalImg" src="" alt="Graphic Plate" />
+      </div>
+      <div class="gfx-meta-bar">
+        <div>
+          <span class="badge-mono" id="gfxModalTag">PLATE</span>
+          <h3 id="gfxModalTitle">Poster Title</h3>
+        </div>
+        <div class="gfx-nav-btns">
+          <button type="button" class="btn-ghost" id="gfxPrevBtn">← PREV</button>
+          <button type="button" class="btn-primary" id="gfxNextBtn">NEXT →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

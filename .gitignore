@@ -1,0 +1,9 @@
+# Ignore raw multi-hundred-MB / 1GB source files in root (web-optimized versions live in assets/)
+/*.mp4
+/*.pdf
+/image.png
+/Redline*.png
+/Sandwich*.png
+.DS_Store
+Thumbs.db
+__pycache__/

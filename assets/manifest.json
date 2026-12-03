@@ -1,0 +1,262 @@
+{
+  "videos": [
+    {
+      "slug": "redline-espresso-hook",
+      "originalFile": "samplev2_r2.mp4",
+      "webVideo": "assets/videos/redline-espresso-hook.mp4",
+      "poster": "assets/posters/redline-espresso-hook.jpg",
+      "duration": 7.47,
+      "origResolution": "2160x3840",
+      "origFps": 29.97,
+      "origSizeMB": 67.7,
+      "webSizeMB": 1.91
+    },
+    {
+      "slug": "redline-kitchen-craft",
+      "originalFile": "samplev4.mp4",
+      "webVideo": "assets/videos/redline-kitchen-craft.mp4",
+      "poster": "assets/posters/redline-kitchen-craft.jpg",
+      "duration": 27.32,
+      "origResolution": "2160x3840",
+      "origFps": 60.0,
+      "origSizeMB": 497.2,
+      "webSizeMB": 9.48
+    },
+    {
+      "slug": "chocolate-full-process",
+      "originalFile": "better.mp4",
+      "webVideo": "assets/videos/chocolate-full-process.mp4",
+      "poster": "assets/posters/chocolate-full-process.jpg",
+      "duration": 53.27,
+      "origResolution": "2160x3840",
+      "origFps": 30.0,
+      "origSizeMB": 485.1,
+      "webSizeMB": 7.94
+    },
+    {
+      "slug": "chocolate-we-cook",
+      "originalFile": "IMG_1977.mp4",
+      "webVideo": "assets/videos/chocolate-we-cook.mp4",
+      "poster": "assets/posters/chocolate-we-cook.jpg",
+      "duration": 9.88,
+      "origResolution": "2160x3840",
+      "origFps": 60.0,
+      "origSizeMB": 178.2,
+      "webSizeMB": 2.51
+    },
+    {
+      "slug": "chocolate-idea-result",
+      "originalFile": "IMG_1999.mp4",
+      "webVideo": "assets/videos/chocolate-idea-result.mp4",
+      "poster": "assets/posters/chocolate-idea-result.jpg",
+      "duration": 8.48,
+      "origResolution": "2160x3840",
+      "origFps": 60.0,
+      "origSizeMB": 167.5,
+      "webSizeMB": 1.84
+    },
+    {
+      "slug": "chocolate-process-vs-result",
+      "originalFile": "idk (1).mp4",
+      "webVideo": "assets/videos/chocolate-process-vs-result.mp4",
+      "poster": "assets/posters/chocolate-process-vs-result.jpg",
+      "duration": 10.28,
+      "origResolution": "2160x3840",
+      "origFps": 29.97,
+      "origSizeMB": 93.3,
+      "webSizeMB": 2.64
+    },
+    {
+      "slug": "chocolate-pov-craving",
+      "originalFile": "idk.mp4",
+      "webVideo": "assets/videos/chocolate-pov-craving.mp4",
+      "poster": "assets/posters/chocolate-pov-craving.jpg",
+      "duration": 11.88,
+      "origResolution": "2160x3840",
+      "origFps": 60.0,
+      "origSizeMB": 205.1,
+      "webSizeMB": 1.58
+    },
+    {
+      "slug": "founder-car-retention",
+      "originalFile": "Nested Sequence 02.mp4",
+      "webVideo": "assets/videos/founder-car-retention.mp4",
+      "poster": "assets/posters/founder-car-retention.jpg",
+      "duration": 59.21,
+      "origResolution": "2160x3840",
+      "origFps": 59.94,
+      "origSizeMB": 1104.2,
+      "webSizeMB": 8.9
+    },
+    {
+      "slug": "creator-multi-scene",
+      "originalFile": "sssssIMG_2028_1.mp4",
+      "webVideo": "assets/videos/creator-multi-scene.mp4",
+      "poster": "assets/posters/creator-multi-scene.jpg",
+      "duration": 35.52,
+      "origResolution": "2160x3840",
+      "origFps": 60.0,
+      "origSizeMB": 674.7,
+      "webSizeMB": 8.4
+    },
+    {
+      "slug": "festive-fashion-lookbook",
+      "originalFile": "Sample(2)(cc1).mp4",
+      "webVideo": "assets/videos/festive-fashion-lookbook.mp4",
+      "poster": "assets/posters/festive-fashion-lookbook.jpg",
+      "duration": 32.91,
+      "origResolution": "1080x1920",
+      "origFps": 100.0,
+      "origSizeMB": 266.0,
+      "webSizeMB": 12.92
+    },
+    {
+      "slug": "tejas-campus-film",
+      "originalFile": "SnapReels.mp4",
+      "webVideo": "assets/videos/tejas-campus-film.mp4",
+      "poster": "assets/posters/tejas-campus-film.jpg",
+      "duration": 18.33,
+      "origResolution": "720x1280",
+      "origFps": 30.0,
+      "origSizeMB": 19.3,
+      "webSizeMB": 4.61
+    }
+  ],
+  "pdfGraphics": [
+    {
+      "page": 1,
+      "title": "01 \u00b7 a bold graphic poster in redline caf\u00e9 style on a",
+      "file": "assets/graphics/redline_deck/page_01.png"
+    },
+    {
+      "page": 2,
+      "title": "02 \u00b7 a clean bold retro modern cafe poster advertisem",
+      "file": "assets/graphics/redline_deck/page_02.png"
+    },
+    {
+      "page": 3,
+      "title": "03 \u00b7 a clean edit of the same poster but now the botto",
+      "file": "assets/graphics/redline_deck/page_03.png"
+    },
+    {
+      "page": 4,
+      "title": "04 \u00b7 a clean graphic design compilation a grid of 6 pr",
+      "file": "assets/graphics/redline_deck/page_04.png"
+    },
+    {
+      "page": 5,
+      "title": "05 \u00b7 a clean high end food advertising poster in redli",
+      "file": "assets/graphics/redline_deck/page_05.png"
+    },
+    {
+      "page": 6,
+      "title": "06 \u00b7 a clean minimal beige cream background food poste",
+      "file": "assets/graphics/redline_deck/page_06.png"
+    },
+    {
+      "page": 7,
+      "title": "07 \u00b7 a clean minimal cafe poster on a warm cream backg",
+      "file": "assets/graphics/redline_deck/page_07.png"
+    },
+    {
+      "page": 8,
+      "title": "08 \u00b7 a clean minimal high end food poster in cream ba",
+      "file": "assets/graphics/redline_deck/page_08.png"
+    },
+    {
+      "page": 9,
+      "title": "09 \u00b7 a clean minimal poster styled like the redline th",
+      "file": "assets/graphics/redline_deck/page_09.png"
+    },
+    {
+      "page": 10,
+      "title": "10 \u00b7 a clean minimalist food poster on a warm cream iv",
+      "file": "assets/graphics/redline_deck/page_10.png"
+    },
+    {
+      "page": 11,
+      "title": "11 \u00b7 a clean minimalist food poster on a warm off whit",
+      "file": "assets/graphics/redline_deck/page_11.png"
+    },
+    {
+      "page": 12,
+      "title": "12 \u00b7 a clean styled food poster for redline cafe n ga",
+      "file": "assets/graphics/redline_deck/page_12.png"
+    },
+    {
+      "page": 13,
+      "title": "13 \u00b7 a polished modern this or that poll poster for",
+      "file": "assets/graphics/redline_deck/page_13.png"
+    },
+    {
+      "page": 14,
+      "title": "14 \u00b7 a premium stylish food ad poster for a caf\u00e9 a cl",
+      "file": "assets/graphics/redline_deck/page_14.png"
+    },
+    {
+      "page": 15,
+      "title": "15 \u00b7 a side by side diptych dual poster layout left",
+      "file": "assets/graphics/redline_deck/page_15.png"
+    },
+    {
+      "page": 16,
+      "title": "16 \u00b7 a sleek cinematic editorial poster style graphic",
+      "file": "assets/graphics/redline_deck/page_16.png"
+    },
+    {
+      "page": 17,
+      "title": "17 \u00b7 a split diptych advertising poster for redline caf",
+      "file": "assets/graphics/redline_deck/page_17.png"
+    },
+    {
+      "page": 18,
+      "title": "18 \u00b7 a split side by side marketing poster layout for",
+      "file": "assets/graphics/redline_deck/page_18.png"
+    },
+    {
+      "page": 19,
+      "title": "19 \u00b7 a split two panel food advertisement composition f",
+      "file": "assets/graphics/redline_deck/page_19.png"
+    },
+    {
+      "page": 20,
+      "title": "20 \u00b7 a split two panel promotional food poster for redl",
+      "file": "assets/graphics/redline_deck/page_20.png"
+    },
+    {
+      "page": 21,
+      "title": "21 \u00b7 a stylized caf\u00e9 food poster for redline a moody",
+      "file": "assets/graphics/redline_deck/page_21.png"
+    },
+    {
+      "page": 22,
+      "title": "22 \u00b7 hummus toast style 1",
+      "file": "assets/graphics/redline_deck/page_22.png"
+    },
+    {
+      "page": 23,
+      "title": "23 \u00b7 hummus toast style 2",
+      "file": "assets/graphics/redline_deck/page_23.png"
+    },
+    {
+      "page": 24,
+      "title": "24 \u00b7 hummus toast style 3",
+      "file": "assets/graphics/redline_deck/page_24.png"
+    },
+    {
+      "page": 25,
+      "title": "25 \u00b7 burger style 1",
+      "file": "assets/graphics/redline_deck/page_25.png"
+    },
+    {
+      "page": 26,
+      "title": "26 \u00b7 burger style 2",
+      "file": "assets/graphics/redline_deck/page_26.png"
+    },
+    {
+      "page": 27,
+      "title": "27 \u00b7 burger style 3",
+      "file": "assets/graphics/redline_deck/page_27.png"
+    }
+  ]
+}

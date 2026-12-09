@@ -120,6 +120,50 @@
       "origFps": 30.0,
       "origSizeMB": 19.3,
       "webSizeMB": 4.61
+    },
+    {
+      "slug": "courista-sample1",
+      "originalFile": "courista sample1 .mp4",
+      "webVideo": "assets/videos/courista-sample1.mp4",
+      "poster": "assets/posters/courista-sample1.jpg",
+      "duration": 16.28,
+      "origResolution": "2160x3840",
+      "origFps": 25.0,
+      "origSizeMB": 114.5,
+      "webSizeMB": 3.25
+    },
+    {
+      "slug": "courista-v2-vintage",
+      "originalFile": "sample1_v2(more vintage).mp4",
+      "webVideo": "assets/videos/courista-v2-vintage.mp4",
+      "poster": "assets/posters/courista-v2-vintage.jpg",
+      "duration": 16.28,
+      "origResolution": "2160x3840",
+      "origFps": 25.0,
+      "origSizeMB": 113.9,
+      "webSizeMB": 3.27
+    },
+    {
+      "slug": "courista-v3-grain",
+      "originalFile": "sample1_v3(grain).mp4",
+      "webVideo": "assets/videos/courista-v3-grain.mp4",
+      "poster": "assets/posters/courista-v3-grain.jpg",
+      "duration": 16.28,
+      "origResolution": "2160x3840",
+      "origFps": 25.0,
+      "origSizeMB": 126.2,
+      "webSizeMB": 9.89
+    },
+    {
+      "slug": "courista-weekend-story",
+      "originalFile": "sample2.mp4",
+      "webVideo": "assets/videos/courista-weekend-story.mp4",
+      "poster": "assets/posters/courista-weekend-story.jpg",
+      "duration": 22.67,
+      "origResolution": "2160x3840",
+      "origFps": 60.0,
+      "origSizeMB": 162.6,
+      "webSizeMB": 4.75
     }
   ],
   "pdfGraphics": [

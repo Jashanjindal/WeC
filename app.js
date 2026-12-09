@@ -5,6 +5,90 @@
 
 const VIDEOS = [
   {
+    slug: 'courista-weekend-story',
+    title: 'Courista — "Weekend Story" Split-Grid Cut',
+    client: 'Courista Pickleball & Café',
+    category: 'courista',
+    categoryLabel: 'Courista',
+    duration: 22.67,
+    origResolution: '2160×3840 (4K)',
+    origFps: 60,
+    origSizeMB: '162.6 MB',
+    webVideo: 'assets/videos/courista-weekend-story.mp4',
+    poster: 'assets/posters/courista-weekend-story.jpg',
+    hook: '3-frame split-grid court opener cutting into espresso grinder, toasted bun pull & tasting payoff.',
+    craft: [
+      '3-panel horizontal split-screen opener showcasing pickleball court & café energy',
+      '60fps espresso grinder & bun-pull tactile food macro cuts',
+      'Dual-type "WEEKEND Story" gold/white centered title lock',
+      '4K 60fps master export pipeline'
+    ],
+    tags: ['4K 60FPS', 'Split-Screen', 'Hospitality']
+  },
+  {
+    slug: 'courista-v3-grain',
+    title: 'Courista — 35mm Grain Film Cut (v3)',
+    client: 'Courista Pickleball & Café',
+    category: 'courista',
+    categoryLabel: 'Courista',
+    duration: 16.28,
+    origResolution: '2160×3840 (4K)',
+    origFps: 25,
+    origSizeMB: '126.2 MB',
+    webVideo: 'assets/videos/courista-v3-grain.mp4',
+    poster: 'assets/posters/courista-v3-grain.jpg',
+    hook: 'Analog 35mm grain pass: saree court motion → candlelit grilled sandwich → glowing Couris sign.',
+    craft: [
+      'Organic 35mm film grain & halation finish for boutique hospitality mood',
+      'Motion-blur saree opener transitioning to warm low-light table craft',
+      'Glowing backlit "Couris" brand signage night lockup',
+      '25fps cinematic cadence'
+    ],
+    tags: ['4K UHD', '35mm Grain', 'Color Grade v3']
+  },
+  {
+    slug: 'courista-v2-vintage',
+    title: 'Courista — "More Vintage" Grade (v2)',
+    client: 'Courista Pickleball & Café',
+    category: 'courista',
+    categoryLabel: 'Courista',
+    duration: 16.28,
+    origResolution: '2160×3840 (4K)',
+    origFps: 25,
+    origSizeMB: '113.9 MB',
+    webVideo: 'assets/videos/courista-v2-vintage.mp4',
+    poster: 'assets/posters/courista-v2-vintage.jpg',
+    hook: 'Deep Kodak-inspired warm vintage tint pass balancing outdoor court daylight and night café ambience.',
+    craft: [
+      'Warm amber-green vintage shadow LUT tailored for brand consistency',
+      'Clean comparison deliverable alongside v1 & v3 film grain passes',
+      'Tactile sandwich & spiced bun pull close-ups',
+      '4K 25fps cinema timeline'
+    ],
+    tags: ['4K UHD', 'Vintage LUT', 'Color Grade v2']
+  },
+  {
+    slug: 'courista-sample1',
+    title: 'Courista — Heritage Court & Café Cut (v1)',
+    client: 'Courista Pickleball & Café',
+    category: 'courista',
+    categoryLabel: 'Courista',
+    duration: 16.28,
+    origResolution: '2160×3840 (4K)',
+    origFps: 25,
+    origSizeMB: '114.5 MB',
+    webVideo: 'assets/videos/courista-sample1.mp4',
+    poster: 'assets/posters/courista-sample1.jpg',
+    hook: 'Jaipur heritage court movement cutting into intimate candlelit food pulls and glowing sign reveal.',
+    craft: [
+      'Cultural storytelling opener pairing traditional saree drape with modern pickleball court',
+      'Smooth tonal transition from daylight court to moody evening café lighting',
+      'Clean base color pass for A/B/C client review',
+      '16.28s tight retention arc'
+    ],
+    tags: ['4K UHD', '25 FPS', 'Brand Story']
+  },
+  {
     slug: 'founder-car-retention',
     title: 'Tech & AI Founder Breakdown',
     client: 'Personal Brand / Tech',
@@ -401,11 +485,13 @@ const TIMELINE_TRACKS = [
     sub: 'Hospitality Reels',
     cls: 'track-v1',
     clips: [
-      { type: 'video', slug: 'redline-espresso-hook', label: 'Espresso Hook', meta: '07.5s · 4K', pct: 8 },
-      { type: 'video', slug: 'redline-kitchen-craft', label: 'RedLine Kitchen', meta: '27.3s · 60fps', pct: 26 },
-      { type: 'video', slug: 'chocolate-we-cook', label: 'We Cook / Enjoy', meta: '09.9s · 60fps', pct: 48 },
-      { type: 'video', slug: 'chocolate-idea-result', label: 'Idea → Result', meta: '08.5s · 60fps', pct: 68 },
-      { type: 'video', slug: 'chocolate-pov-craving', label: 'POV Craving', meta: '11.9s · 60fps', pct: 86 }
+      { type: 'video', slug: 'courista-weekend-story', label: 'Courista Weekend', meta: '22.7s · 60fps', pct: 6 },
+      { type: 'video', slug: 'courista-v3-grain', label: 'Courista 35mm', meta: '16.3s · Grain', pct: 20 },
+      { type: 'video', slug: 'redline-espresso-hook', label: 'Espresso Hook', meta: '07.5s · 4K', pct: 36 },
+      { type: 'video', slug: 'redline-kitchen-craft', label: 'RedLine Kitchen', meta: '27.3s · 60fps', pct: 52 },
+      { type: 'video', slug: 'chocolate-we-cook', label: 'We Cook / Enjoy', meta: '09.9s · 60fps', pct: 68 },
+      { type: 'video', slug: 'chocolate-idea-result', label: 'Idea → Result', meta: '08.5s · 60fps', pct: 82 },
+      { type: 'video', slug: 'chocolate-pov-craving', label: 'POV Craving', meta: '11.9s · 60fps', pct: 94 }
     ]
   },
   {
